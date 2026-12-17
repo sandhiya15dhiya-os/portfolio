@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sandhiya C. — Cyber Security, Cloud, DevOps &amp; Python Full-Stack Portfolio</title>
+  <meta name="description" content="Portfolio of Sandhiya C., B.E. Computer Science Engineering (Cyber Security) undergraduate specializing in Cyber Security, Cloud Platforms, Python Full-Stack Development, and DevOps." />
+  <meta name="theme-color" content="#070B14" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Stylish Animated Intro Preloader ("Sandhiya C") -->
+  <div class="preloader" id="preloader" aria-label="Loading Sandhiya C. portfolio">
+    <div class="preloader-inner">
+      <div class="preloader-signature" id="preloaderSignature">
+        <span class="signature-dot signature-dot-top" aria-hidden="true"></span>
+        <span class="signature-name">Sandhiya C</span>
+        <span class="signature-dot signature-dot-bottom" aria-hidden="true"></span>
+      </div>
+
+      <div class="preloader-loading" id="preloaderLoading">
+        <span>LOADING</span>
+        <div class="preloader-dots" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Concentric Ring-Ring Pointer Canvas -->
+  <canvas class="ripple-canvas" id="rippleCanvas" aria-hidden="true"></canvas>
+
+  <!-- Ambient Animated Cyber-Slate Background -->
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="bg-orb bg-orb-1"></div>
+    <div class="bg-orb bg-orb-2"></div>
+    <div class="bg-orb bg-orb-3"></div>
+  </div>
+
+  <!-- Proper Sticky Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Sandhiya C. Home">
+        <span class="brand-signature">Sandhiya C</span>
+      </a>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#domains" class="nav-link">Domains</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#journey" class="nav-link">Journey</a>
+        <a href="#publications" class="nav-link">Publications</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="assets/resume/Sandhiya_Resume.pdf" download="Sandhiya_C_Resume.pdf" class="btn btn-sm btn-outline header-resume">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <span>Resume</span>
+        </a>
+        <a href="#contact" class="btn btn-sm btn-primary header-hire">Let&rsquo;s Talk</a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="#home" class="mobile-link">Home</a>
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#domains" class="mobile-link">4 Core Domains</a>
+        <a href="#projects" class="mobile-link">Projects</a>
+        <a href="#journey" class="mobile-link">Journey &amp; Highlights</a>
+        <a href="#publications" class="mobile-link">Publications</a>
+        <a href="#education" class="mobile-link">Education &amp; Certifications</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+        <div class="mobile-drawer-actions">
+          <a href="assets/resume/Sandhiya_Resume.pdf" download="Sandhiya_C_Resume.pdf" class="btn btn-outline">Download Resume</a>
+          <a href="#contact" class="btn btn-primary">Let&rsquo;s Talk</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal reveal-left">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to Full-Time &amp; SDE Roles &middot; Class of 2027</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I&rsquo;m <span class="text-gradient">Sandhiya C.</span>
+          </h1>
+
+          <div class="hero-typing-row" aria-live="polite">
+            <span class="typing-text" id="typingText">Python Full-Stack Developer</span>
+            <span class="typing-cursor" aria-hidden="true"></span>
+          </div>
+
+          <p class="hero-role">
+            B.E. CSE (Cyber Security) Undergraduate &middot; SIET Coimbatore
+          </p>
+
+          <p class="hero-lead">
+            Building secure, scalable full-stack web applications, automated CI/CD pipelines, real-time monitoring stacks, and defensive threat-detection systems.
+          </p>
+
+          <div class="hero-meta">
+            <span class="meta-chip">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              Tamil Nadu, India
+            </span>
+            <span class="meta-chip">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              SIET Coimbatore &middot; 8.67 CGPA
+            </span>
+          </div>
+
+          <div class="hero-cta-row">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <a href="assets/resume/Sandhiya_Resume.pdf" download="Sandhiya_C_Resume.pdf" class="btn btn-outline">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span>Download Resume</span>
+            </a>
+            <a href="#contact" class="btn btn-ghost">Contact Me</a>
+          </div>
+
+          <div class="hero-socials" aria-label="Social Profiles">
+            <a href="https://github.com/sandhiya15dhiya-os" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="GitHub">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.92.58.11.79-.25.79-.55 0-.27-.01-1.18-.02-2.14-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.16 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://www.linkedin.com/in/sandhiya-c-7b65b9292/" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="LinkedIn">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="https://leetcode.com/u/Sandhiya_15/" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="LeetCode">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.48 0a1.37 1.37 0 0 0-.96.41L7.12 5.83l4.28 4.28 5.4-5.41a1.37 1.37 0 0 0 0-1.94L14.44.41A1.37 1.37 0 0 0 13.48 0ZM5.69 7.26 2.15 10.8a4.68 4.68 0 0 0 0 6.62l4.43 4.43a4.68 4.68 0 0 0 6.62 0l3.54-3.54-1.94-1.94-3.54 3.54a1.94 1.94 0 0 1-2.74 0l-4.43-4.43a1.94 1.94 0 0 1 0-2.74l3.54-3.54L5.69 7.26Zm5.06 5.62a1.37 1.37 0 1 0 0 2.74h9.88a1.37 1.37 0 1 0 0-2.74h-9.88Z"/></svg>
+              <span>LeetCode</span>
+            </a>
+            <a href="mailto:sandhiya15dhiya@gmail.com" class="social-pill" aria-label="Email">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <span>Email</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Dark Cyber-Studio Portrait Card -->
+        <aside class="hero-card-wrap reveal reveal-right" aria-label="Portrait of Sandhiya C.">
+          <div class="portrait-glow" aria-hidden="true"></div>
+          <div class="portrait-card spotlight-card">
+            <div class="portrait-frame img-reveal-wrap">
+              <img
+                src="assets/images/sandhiya-portrait.jpg"
+                alt="Portrait of Sandhiya C., B.E. CSE (Cyber Security) Undergraduate"
+                class="portrait-img slow-img"
+              />
+            </div>
+
+            <div class="dev-card-footer">
+              <div class="mini-metric">
+                <span class="mini-metric-val count-up" data-target="8.67" data-decimals="2">8.67</span>
+                <span class="mini-metric-lbl">CGPA</span>
+              </div>
+              <div class="mini-metric">
+                <span class="mini-metric-val count-up" data-target="7" data-decimals="0">7</span>
+                <span class="mini-metric-lbl">Projects</span>
+              </div>
+              <div class="mini-metric">
+                <span class="mini-metric-val count-up" data-target="3" data-decimals="0">3</span>
+                <span class="mini-metric-lbl">Publications</span>
+              </div>
+              <div class="mini-metric">
+                <span class="mini-metric-val count-up" data-target="8" data-suffix="+" data-decimals="0">8+</span>
+                <span class="mini-metric-lbl">Certifications</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About Section (Bento Grid) -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal reveal-up">
+          <span class="eyebrow">01 / About</span>
+          <h2 class="section-title">Engineering software that is scalable by design and secure by default.</h2>
+        </div>
+
+        <div class="about-bento">
+          <article class="bento-card spotlight-card about-main reveal reveal-left">
+            <p class="about-lead">
+              I&rsquo;m a <strong>B.E. Computer Science Engineering (Cyber Security)</strong> undergraduate at <strong>Sri Shakthi Institute of Engineering and Technology, Coimbatore</strong> (2023 &ndash; 2027), maintaining an <strong>8.67 CGPA</strong>.
+            </p>
+            <p>
+              My work sits at the intersection of <strong>Python Full-Stack Development</strong>, <strong>Cloud Infrastructure</strong>, <strong>DevOps Automation</strong>, and <strong>Cyber Security</strong>. From shipping RESTful web platforms with FastAPI, Flask, React, PostgreSQL, and MongoDB to containerizing microservices with Docker, automating AWS EC2 deployments through Jenkins CI/CD, and building Prometheus/Grafana monitoring and blue-team threat detection tools, I enjoy owning systems end-to-end.
+            </p>
+            <p>
+              Beyond engineering projects, I have authored <strong>three peer-reviewed research publications</strong> in cloud encryption, ML security monitoring, and IoT attendance security, completed the <strong>Deloitte Cyber Job Simulation</strong>, and secured <strong>2nd Position in Code Debugging</strong> at Dr. SNS College of Technology.
+            </p>
+            <div class="about-highlights-row">
+              <div class="about-mini-pill">
+                <span class="stat-badge stat-badge-teal">Academic</span>
+                <strong>8.67 CGPA</strong> &middot; 100% SSLC
+              </div>
+              <div class="about-mini-pill">
+                <span class="stat-badge stat-badge-amber">Recognition</span>
+                <strong>2nd Prize</strong> &middot; Code Debugging
+              </div>
+            </div>
+          </article>
+
+          <div class="dev-card spotlight-card reveal reveal-right" aria-label="Interactive Developer Profile Card">
+            <div class="dev-card-bar">
+              <div class="dev-card-dots" aria-hidden="true">
+                <span class="dot-coral"></span>
+                <span class="dot-amber"></span>
+                <span class="dot-teal"></span>
+              </div>
+              <div class="dev-card-tabs" role="tablist" aria-label="Profile views">
+                <button type="button" class="dev-tab active" role="tab" aria-selected="true" data-tab="profile">profile.json</button>
+                <button type="button" class="dev-tab" role="tab" aria-selected="false" data-tab="domains">domains.yml</button>
+                <button type="button" class="dev-tab" role="tab" aria-selected="false" data-tab="status">status.sh</button>
+              </div>
+            </div>
+
+            <div class="dev-card-body">
+              <div class="dev-pane active" id="pane-profile" role="tabpanel">
+<pre class="code-block"><code><span class="c-punct">{</span>
+  <span class="c-key">"engineer"</span><span class="c-punct">:</span> <span class="c-str">"Sandhiya C."</span><span class="c-punct">,</span>
+  <span class="c-key">"degree"</span><span class="c-punct">:</span> <span class="c-str">"B.E. CSE (Cyber Security)"</span><span class="c-punct">,</span>
+  <span class="c-key">"cgpa"</span><span class="c-punct">:</span> <span class="c-num">8.67</span><span class="c-punct">,</span>
+  <span class="c-key">"core_domains"</span><span class="c-punct">:</span> <span class="c-punct">[</span>
+    <span class="c-str">"Cyber Security"</span><span class="c-punct">,</span>
+    <span class="c-str">"Cloud Platforms"</span><span class="c-punct">,</span>
+    <span class="c-str">"Python Full-Stack"</span><span class="c-punct">,</span>
+    <span class="c-str">"DevOps &amp; Monitoring"</span>
+  <span class="c-punct">],</span>
+  <span class="c-key">"publications"</span><span class="c-punct">:</span> <span class="c-num">3</span><span class="c-punct">,</span>
+  <span class="c-key">"nptel_elite"</span><span class="c-punct">:</span> <span class="c-bool">true</span>
+<span class="c-punct">}</span></code></pre>
+              </div>
+
+              <div class="dev-pane" id="pane-domains" role="tabpanel" hidden>
+<pre class="code-block"><code><span class="c-comment"># 4 Core Engineering Pillars</span>
+<span class="c-key">cyber_security</span><span class="c-punct">:</span>
+  <span class="c-punct">-</span> <span class="c-str">Blue Team Threat Detection</span>
+  <span class="c-punct">-</span> <span class="c-str">Cloud Security &amp; Encryption</span>
+<span class="c-key">cloud_platforms</span><span class="c-punct">:</span>
+  <span class="c-punct">-</span> <span class="c-str">AWS EC2, IAM, S3, Render</span>
+<span class="c-key">python_fullstack</span><span class="c-punct">:</span>
+  <span class="c-punct">-</span> <span class="c-str">FastAPI, Flask, React, Tailwind</span>
+  <span class="c-punct">-</span> <span class="c-str">PostgreSQL, MongoDB, Gemini API</span>
+<span class="c-key">devops</span><span class="c-punct">:</span>
+  <span class="c-punct">-</span> <span class="c-str">Docker, Jenkins CI/CD</span>
+  <span class="c-punct">-</span> <span class="c-str">Prometheus &amp; Grafana</span></code></pre>
+              </div>
+
+              <div class="dev-pane" id="pane-status" role="tabpanel" hidden>
+<pre class="code-block"><code><span class="c-prompt">$</span> sandhiya --verify-credentials
+<span class="c-ok">[PASS]</span> B.E. CSE (Cyber Security) · CGPA 8.67
+<span class="c-ok">[PASS]</span> 7 Production &amp; Security Repositories
+<span class="c-ok">[PASS]</span> 3 Peer-Reviewed Journal Papers
+<span class="c-ok">[PASS]</span> Deloitte Cyber Job Simulation (2026)
+<span class="c-ok">[PASS]</span> 2nd Prize · Code Debugging @ Dr. SNS
+<span class="c-ok">[PASS]</span> NPTEL Elite · Cyber Security (72%)
+<span class="c-info">&gt;</span> Status: Ready to ship secure systems.</code></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 Core Domains & Technical Skills -->
+    <section class="section section-alt" id="domains">
+      <div class="container">
+        <div class="section-head reveal reveal-up">
+          <span class="eyebrow">02 / Technical Toolkit</span>
+          <h2 class="section-title">4 Core Engineering Domains</h2>
+          <p class="section-sub">A multidisciplinary stack connecting secure software development, cloud infrastructure, and automated observability.</p>
+        </div>
+
+        <div class="domains-grid" id="domainsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head-split reveal reveal-up">
+          <div class="section-head">
+            <span class="eyebrow">03 / Projects</span>
+            <h2 class="section-title">Featured Engineering Work</h2>
+            <p class="section-sub">Real-world platforms, security monitors, DevOps pipelines, and IoT systems built from scratch.</p>
+          </div>
+
+          <div class="filter-bar" id="projectFilters" role="tablist" aria-label="Filter projects by domain"></div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Experience & Technical Journey -->
+    <section class="section section-alt" id="journey">
+      <div class="container">
+        <div class="section-head reveal reveal-up">
+          <span class="eyebrow">04 / Experience &amp; Highlights</span>
+          <h2 class="section-title">Practical Experience &amp; Milestones</h2>
+          <p class="section-sub">Hands-on industry simulations, competitive engineering recognition, and independent research contributions.</p>
+        </div>
+
+        <div class="journey-timeline" id="journeyTimeline"></div>
+      </div>
+    </section>
+
+    <!-- Research Publications -->
+    <section class="section" id="publications">
+      <div class="container">
+        <div class="section-head reveal reveal-up">
+          <span class="eyebrow">05 / Publications</span>
+          <h2 class="section-title">Published Research Papers</h2>
+          <p class="section-sub">Peer-reviewed manuscripts spanning homomorphic cloud encryption, ML-driven security alerting, and IoT attendance security.</p>
+        </div>
+
+        <div class="publications-grid" id="publicationsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Education & Certifications -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <div class="section-head reveal reveal-up">
+          <span class="eyebrow">06 / Education &amp; Credentials</span>
+          <h2 class="section-title">Academic Background</h2>
+        </div>
+
+        <div class="edu-bento">
+          <article class="bento-card spotlight-card edu-primary reveal reveal-left">
+            <div class="edu-top">
+              <span class="edu-badge">Undergraduate Degree</span>
+              <span class="edu-year">2023 &ndash; 2027</span>
+            </div>
+            <h3>B.E. &mdash; Computer Science Engineering (Cyber Security)</h3>
+            <p class="edu-inst">Sri Shakthi Institute of Engineering and Technology, Coimbatore</p>
+            <div class="edu-metrics">
+              <div class="edu-metric-box">
+                <span class="edu-metric-lbl">Current CGPA</span>
+                <span class="edu-metric-val">8.67 / 10</span>
+              </div>
+              <div class="edu-metric-box">
+                <span class="edu-metric-lbl">Focus Areas</span>
+                <span class="edu-metric-val">Cyber Security, Cloud, DevOps &amp; Python Full-Stack</span>
+              </div>
+            </div>
+          </article>
+
+          <div class="edu-secondary-stack reveal reveal-right">
+            <article class="bento-card spotlight-card edu-sub">
+              <div class="edu-top">
+                <span class="edu-badge edu-badge-muted">Higher Secondary (HSC)</span>
+                <span class="edu-year">2022 &ndash; 2023</span>
+              </div>
+              <h4>Scism Matric Higher Secondary School</h4>
+              <p class="edu-inst">Bodinayakannur, Theni</p>
+              <div class="edu-score">Score: <strong>83.1%</strong></div>
+            </article>
+
+            <article class="bento-card spotlight-card edu-sub">
+              <div class="edu-top">
+                <span class="edu-badge edu-badge-amber">Secondary (SSLC)</span>
+                <span class="edu-year">2020 &ndash; 2021</span>
+              </div>
+              <h4>SNM Fund Matric Higher Secondary School</h4>
+              <p class="edu-inst">Sivakasi</p>
+              <div class="edu-score">Score: <strong>100%</strong></div>
+            </article>
+          </div>
+        </div>
+
+        <div class="subsection-head reveal reveal-up">
+          <h3>Certifications &amp; Workshops</h3>
+          <p>Click any certificate preview to inspect the full credential.</p>
+        </div>
+
+        <div class="certs-grid" id="certsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-banner spotlight-card reveal reveal-scale">
+          <div class="contact-banner-copy">
+            <span class="eyebrow">07 / Contact</span>
+            <h2 class="section-title">Let&rsquo;s build something secure and impactful.</h2>
+            <p class="section-sub">
+              Looking for a motivated full-time or entry-level engineer across Full-Stack Python, Cloud, DevOps, or Cyber Security? Reach out directly or grab my latest resume.
+            </p>
+          </div>
+          <div class="contact-banner-actions">
+            <a href="mailto:sandhiya15dhiya@gmail.com" class="btn btn-primary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <span>Send Email</span>
+            </a>
+            <button type="button" class="btn btn-outline" id="copyEmailBtn" data-email="sandhiya15dhiya@gmail.com">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <span>Copy Email</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <a class="bento-card spotlight-card contact-card reveal reveal-up" style="--delay: 0ms" href="mailto:sandhiya15dhiya@gmail.com">
+            <span class="contact-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </span>
+            <span class="contact-label">Email</span>
+            <span class="contact-value">sandhiya15dhiya@gmail.com</span>
+          </a>
+
+          <a class="bento-card spotlight-card contact-card reveal reveal-up" style="--delay: 80ms" href="https://www.linkedin.com/in/sandhiya-c-7b65b9292/" target="_blank" rel="noopener noreferrer">
+            <span class="contact-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+            </span>
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-value">/in/sandhiya-c-7b65b9292</span>
+          </a>
+
+          <a class="bento-card spotlight-card contact-card reveal reveal-up" style="--delay: 160ms" href="https://github.com/sandhiya15dhiya-os" target="_blank" rel="noopener noreferrer">
+            <span class="contact-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.92.58.11.79-.25.79-.55 0-.27-.01-1.18-.02-2.14-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.16 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+            </span>
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">@sandhiya15dhiya-os</span>
+          </a>
+
+          <a class="bento-card spotlight-card contact-card reveal reveal-up" style="--delay: 240ms" href="https://leetcode.com/u/Sandhiya_15/" target="_blank" rel="noopener noreferrer">
+            <span class="contact-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M13.48 0a1.37 1.37 0 0 0-.96.41L7.12 5.83l4.28 4.28 5.4-5.41a1.37 1.37 0 0 0 0-1.94L14.44.41A1.37 1.37 0 0 0 13.48 0ZM5.69 7.26 2.15 10.8a4.68 4.68 0 0 0 0 6.62l4.43 4.43a4.68 4.68 0 0 0 6.62 0l3.54-3.54-1.94-1.94-3.54 3.54a1.94 1.94 0 0 1-2.74 0l-4.43-4.43a1.94 1.94 0 0 1 0-2.74l3.54-3.54L5.69 7.26Zm5.06 5.62a1.37 1.37 0 1 0 0 2.74h9.88a1.37 1.37 0 1 0 0-2.74h-9.88Z"/></svg>
+            </span>
+            <span class="contact-label">LeetCode</span>
+            <span class="contact-value">/u/Sandhiya_15</span>
+          </a>
+
+          <a class="bento-card spotlight-card contact-card reveal reveal-up" style="--delay: 320ms" href="assets/resume/Sandhiya_Resume.pdf" download="Sandhiya_C_Resume.pdf">
+            <span class="contact-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><polyline points="9 15 12 18 15 15"/></svg>
+            </span>
+            <span class="contact-label">Resume</span>
+            <span class="contact-value">Download PDF</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Proper Multi-Column Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-about">
+          <a class="brand" href="#home">
+            <span class="brand-signature">Sandhiya C</span>
+          </a>
+          <p class="footer-desc">
+            Engineering secure Python full-stack platforms, cloud-native microservices, automated CI/CD pipelines, and blue-team security monitoring tools.
+          </p>
+          <span class="footer-status">
+            <span class="status-dot" aria-hidden="true"></span>
+            Open to Full-Time &amp; SDE Roles
+          </span>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#domains">4 Core Domains</a></li>
+            <li><a href="#projects">Featured Projects</a></li>
+            <li><a href="#journey">Journey &amp; Awards</a></li>
+            <li><a href="#publications">Publications</a></li>
+            <li><a href="#education">Education &amp; Certs</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Core Domains</h4>
+          <ul class="footer-links">
+            <li><a href="#domains">Cyber Security</a></li>
+            <li><a href="#domains">Cloud Platforms (AWS)</a></li>
+            <li><a href="#domains">Python Full-Stack</a></li>
+            <li><a href="#domains">DevOps &amp; Observability</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">Connect</h4>
+          <ul class="footer-contact-list">
+            <li><a href="mailto:sandhiya15dhiya@gmail.com">sandhiya15dhiya@gmail.com</a></li>
+            <li>Tamil Nadu, India</li>
+          </ul>
+          <div class="footer-socials" aria-label="Footer Social Links">
+            <a href="https://github.com/sandhiya15dhiya-os" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="GitHub">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.92.58.11.79-.25.79-.55 0-.27-.01-1.18-.02-2.14-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.16 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/sandhiya-c-7b65b9292/" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="LinkedIn">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+            </a>
+            <a href="https://leetcode.com/u/Sandhiya_15/" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="LeetCode">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.48 0a1.37 1.37 0 0 0-.96.41L7.12 5.83l4.28 4.28 5.4-5.41a1.37 1.37 0 0 0 0-1.94L14.44.41A1.37 1.37 0 0 0 13.48 0ZM5.69 7.26 2.15 10.8a4.68 4.68 0 0 0 0 6.62l4.43 4.43a4.68 4.68 0 0 0 6.62 0l3.54-3.54-1.94-1.94-3.54 3.54a1.94 1.94 0 0 1-2.74 0l-4.43-4.43a1.94 1.94 0 0 1 0-2.74l3.54-3.54L5.69 7.26Zm5.06 5.62a1.37 1.37 0 1 0 0 2.74h9.88a1.37 1.37 0 1 0 0-2.74h-9.88Z"/></svg>
+            </a>
+            <a href="mailto:sandhiya15dhiya@gmail.com" class="footer-social-btn" aria-label="Email">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </a>
+          </div>
+          <a href="assets/resume/Sandhiya_Resume.pdf" download="Sandhiya_C_Resume.pdf" class="btn btn-sm btn-outline footer-resume-btn">
+            Download Resume (PDF)
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2026 Sandhiya C. All rights reserved.</p>
+        <a href="#home" class="footer-top-link">
+          <span>Back to Top</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back to Top -->
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <!-- Certificate Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-dialog">
+      <div class="lightbox-header">
+        <div>
+          <h3 id="lightboxTitle">Certificate Preview</h3>
+          <p id="lightboxMeta"></p>
+        </div>
+        <div class="lightbox-actions">
+          <a id="lightboxOpenRaw" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">Open Full Size</a>
+          <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close certificate preview">&times;</button>
+        </div>
+      </div>
+      <div class="lightbox-body">
+        <img id="lightboxImg" src="" alt="" />
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
